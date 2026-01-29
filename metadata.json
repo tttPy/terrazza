@@ -1,0 +1,8 @@
+{
+  "name": "Terrazza Martini 2026",
+  "description": "A social-first digital aperitivo experience bringing the Italian lifestyle to Europe. Discover MARTINI Spritz locations, book RSVPs, and explore premium content.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
